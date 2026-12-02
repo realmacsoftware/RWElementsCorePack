@@ -619,7 +619,9 @@
           "themeColor": {
             "default": {
               "name": "text",
-              "brightness": 50
+              "brightness": 50,
+              "darkName": "text",
+              "darkBrightness": 950
             }
           },
           "visible": "globalControlTypeBg == 'static' && globalBgType == 'color' || (globalControlTypeBg == 'hover' && globalBgState == 'start' && globalBgType == 'color')"
@@ -1842,7 +1844,9 @@
           "themeColor": {
             "default": {
               "name": "brand",
-              "brightness": 500
+              "brightness": 500,
+              "darkName": "brand",
+              "darkBrightness": 400
             }
           }
         },
@@ -1910,7 +1914,9 @@
           "themeColor": {
             "default": {
               "name": "brand",
-              "brightness": 800
+              "brightness": 800,
+              "darkName": "brand",
+              "darkBrightness": 300
             }
           }
         },
@@ -1979,7 +1985,9 @@
           "themeColor": {
             "default": {
               "name": "brand",
-              "brightness": 800
+              "brightness": 800,
+              "darkName": "brand",
+              "darkBrightness": 300
             }
           }
         },
