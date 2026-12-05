@@ -274,7 +274,7 @@
                     "visible": "showIcon == true && iconState == 'closed'",
                     "title": "Color",
                     "id": "iconColorClosed",
-                    "format": "{{value}}",
+                    "format": "data-[open=false]:[&>svg]:text-{{value}}",
                     "themeColor": {
                         "default": {
                             "name": "surface",
