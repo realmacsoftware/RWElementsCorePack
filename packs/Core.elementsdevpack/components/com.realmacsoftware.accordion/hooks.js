@@ -942,7 +942,7 @@ const transformHook = (rw) => {
       iconRotation,
       injectPrefixOnDarkModeColors("[&>svg]", iconColor),
       iconRotationClosed,
-      iconColorClosed && injectPrefixOnDarkModeColors(`[&>svg]:group-data-[open=false]/${id}`, `[&>svg]:group-data-[open=false]/${id}:text-${iconColorClosed.replace(/dark:/g, "dark:text-")}`)
+      iconColorClosed && injectPrefixOnDarkModeColors("data-[open=false]:[&>svg]", iconColorClosed)
     ]).toString()
   };
   rw.setRootElement({
