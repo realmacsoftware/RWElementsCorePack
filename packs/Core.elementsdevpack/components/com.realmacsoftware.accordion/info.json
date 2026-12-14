@@ -2,5 +2,6 @@
   "identifier": "com.realmacsoftware.accordion",
   "title": "Accordion",
   "group": "Interactive",
+  "remixable": true,
   "helpURL": "https://docs.realmacsoftware.com/elements-docs/elements-app/components/built-in-components/accordion"
 }

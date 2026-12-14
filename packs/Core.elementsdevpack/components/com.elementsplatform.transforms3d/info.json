@@ -1,5 +1,6 @@
 {
   "identifier": "com.elementsplatform.transforms3d",
   "title": "3D Transform",
-  "group": "Interactive"
+  "group": "Interactive",
+  "remixable": true
 }

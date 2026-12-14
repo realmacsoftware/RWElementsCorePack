@@ -1,5 +1,6 @@
 {
   "identifier": "com.elementsplatform.mask",
   "title": "Mask",
-  "group": "Media"
+  "group": "Media",
+  "remixable": true
 }

@@ -1,5 +1,6 @@
 {
   "identifier": "com.elementsplatform.shapes",
   "title": "Text Wrap",
-  "group": "Layout"
+  "group": "Layout",
+  "remixable": true
 }
