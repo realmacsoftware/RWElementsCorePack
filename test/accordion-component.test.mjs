@@ -47,14 +47,15 @@ function loadTransformHook() {
         globalBackground: () => "background",
         globalBorders: () => "borders",
         advancedClasses: () => "advanced",
-        injectPrefixOnDarkModeColors: (_prefix, classes) => classes,
+        injectPrefixOnDarkModeColors: (prefix, classes) =>
+            classes.replace(/dark:(.*)/g, `dark:${prefix}:$1`),
     };
 
     vm.runInNewContext(source, sandbox, { filename: hookPath });
     return sandbox.exports.transformHook;
 }
 
-function renderAccordion(id) {
+function renderAccordion(id, overrides = {}) {
     const transformHook = loadTransformHook();
     const closedRotationClass = "data-[open=false]:[&>svg]:rotate-[20deg]";
     const rw = {
@@ -76,6 +77,7 @@ function renderAccordion(id) {
             iconRotationClosed: closedRotationClass,
             iconColorClosed: "",
             globalFilterGroup: "",
+            ...overrides,
         },
         node: { id, parent: { id: "parent" } },
         collections: { tags: [] },
@@ -107,6 +109,30 @@ test("transform hook preserves the concrete closed rotation class", () => {
 
     assert.ok(iconClasses.includes(closedRotationClass));
     assert.ok(!rw.computedProps.classes.icon.includes("group-data-[open=false]"));
+});
+
+test("closed colour is a concrete local data-open class, including its dark pair", () => {
+    const config = JSON.parse(fs.readFileSync(`${componentPath}/properties.config.json`, "utf8"));
+    const iconGroup = config.groups.find((group) => group.title === "Icon");
+    const closedColor = iconGroup.properties.find((property) => property.id === "iconColorClosed");
+    const openColor = "[&>svg]:text-green-600 dark:text-green-400";
+    const closed = "data-[open=false]:[&>svg]:text-red-600 dark:text-red-300";
+
+    assert.equal(closedColor.id, "iconColorClosed");
+    assert.equal(closedColor.format, "data-[open=false]:[&>svg]:text-{{value}}");
+
+    const { rw } = renderAccordion("accordion-one", {
+        iconColor: openColor,
+        iconColorClosed: closed,
+    });
+    const iconClasses = rw.computedProps.classes.icon.split(" ");
+
+    assert.ok(iconClasses.includes("[&>svg]:text-green-600"));
+    assert.ok(iconClasses.includes("dark:[&>svg]:text-green-400"));
+    assert.ok(iconClasses.includes("data-[open=false]:[&>svg]:text-red-600"));
+    assert.ok(iconClasses.includes("dark:data-[open=false]:[&>svg]:text-red-300"));
+    assert.ok(!rw.computedProps.classes.icon.includes("group-data-[open=false]"));
+    assert.ok(!rw.computedProps.classes.icon.includes("/accordion-one"));
 });
 
 test("icon state is bound locally so nested accordions do not share rotation state", () => {
