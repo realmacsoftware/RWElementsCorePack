@@ -19,5 +19,5 @@ These files are intended to be worked on, not just viewed. If you see something 
 
 Elements evolves quickly, and these files are expected to evolve alongside it.
 
-[1]:	https://realmacsoftware.com/rapidweaver/
+[1]:	https://www.realmacsoftware.com/rapidweaver/
 [2]:	https://www.sketch.com
