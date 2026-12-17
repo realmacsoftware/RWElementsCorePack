@@ -2,5 +2,6 @@
   "identifier": "com.elementsplatform.mask",
   "title": "Mask",
   "group": "Media",
-  "remixable": true
+  "remixable": true,
+  "helpURL": "https://docs.realmacsoftware.com/elements/using-elements/components/styling-and-effects/mask"
 }

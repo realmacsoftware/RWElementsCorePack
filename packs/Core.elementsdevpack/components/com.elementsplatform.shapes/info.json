@@ -2,5 +2,6 @@
   "identifier": "com.elementsplatform.shapes",
   "title": "Text Wrap",
   "group": "Layout",
-  "remixable": true
+  "remixable": true,
+  "helpURL": "https://docs.realmacsoftware.com/elements/using-elements/components/layout-components/text-wrap"
 }

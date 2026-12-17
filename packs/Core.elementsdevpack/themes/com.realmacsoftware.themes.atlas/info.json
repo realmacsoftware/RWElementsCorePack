@@ -1,5 +1,6 @@
 {
   "subTitle" : "Structure, clarity, and confidence.",
   "title" : "Atlas",
-  "tailwindVersion": "v4"
+  "tailwindVersion": "v4",
+  "helpURL": "https://forums.realmacsoftware.com/"
 }
