@@ -24,8 +24,7 @@ const hasCount = (value) => value !== undefined && value !== null && value !== "
 const isBreakpointMap = (value) =>
     value !== null && typeof value === "object" && !Array.isArray(value);
 
-// Documented on the rw.getResponsiveValues page as `rw.responsiveProps`:
-// https://docs.realmacsoftware.com/elements-docs/elements-language/component/hooks.js/available-data/rw.getresponsivevalues
+// https://docs.realmacsoftware.com/elements/api-reference/components/hooks.js/available-data/rw.getresponsivevalues
 const getResponsiveValues = (rw) => {
     if (typeof rw.getResponsiveValues === "function") {
         return rw.getResponsiveValues() || {};

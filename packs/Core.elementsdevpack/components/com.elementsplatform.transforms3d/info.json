@@ -2,5 +2,6 @@
   "identifier": "com.elementsplatform.transforms3d",
   "title": "3D Transform",
   "group": "Interactive",
-  "remixable": true
+  "remixable": true,
+  "helpURL": "https://docs.realmacsoftware.com/elements/using-elements/components/styling-and-effects/3d-transform"
 }
