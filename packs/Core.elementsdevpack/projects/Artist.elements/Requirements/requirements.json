@@ -4,7 +4,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Audio",
       "elementId" : "com.realmacsoftware.audioPlaylist",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/content-and-media\/audio-playlist",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -13,7 +13,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Background",
       "elementId" : "com.realmacsoftware.background",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/styling-and-effects\/background",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -22,7 +22,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Button",
       "elementId" : "com.realmacsoftware.button",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/navigation-and-interaction\/button",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -31,7 +31,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Container",
       "elementId" : "com.realmacsoftware.container",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/layout-components\/container",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -40,7 +40,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Flex",
       "elementId" : "com.realmacsoftware.flex",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/layout-components\/flex",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -49,7 +49,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Gallery",
       "elementId" : "com.realmacsoftware.gallery",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/content-and-media\/gallery",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -58,7 +58,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Grid",
       "elementId" : "com.realmacsoftware.grid",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/layout-components\/grid",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -67,7 +67,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Image",
       "elementId" : "com.realmacsoftware.image",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/content-and-media\/image",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -84,7 +84,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Reveal",
       "elementId" : "com.realmacsoftware.reveal",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/navigation-and-interaction\/reveal",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -93,7 +93,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "SVG",
       "elementId" : "com.realmacsoftware.svg",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/content-and-media\/svg",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
@@ -102,7 +102,7 @@
       "developerName" : "Realmac Software",
       "displayName" : "Text",
       "elementId" : "com.realmacsoftware.text",
-      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements-docs\/elements-app\/components\/built-in-components\/navigation-tree",
+      "helpURL" : "https:\/\/docs.realmacsoftware.com\/elements\/using-elements\/components\/content-and-media\/text",
       "packId" : "com.realmac.corepack",
       "packName" : "Core",
       "packVersion" : 2
